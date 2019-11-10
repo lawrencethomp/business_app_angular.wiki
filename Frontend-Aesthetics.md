@@ -13,4 +13,4 @@ The Business App uses the following Libraries and frameworks to power the engine
 
 Later iterations of the Business App are going to use:
 * [Form Controls](https://bulma.io/documentation/form/) as a base object in templates for easier refactoring.
-* [Modals](https://bulma.io/documentation/components/modal/)to present Contact.
+* [Modals](https://bulma.io/documentation/components/modal/) to present Contact.
