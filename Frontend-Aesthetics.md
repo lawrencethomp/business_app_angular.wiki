@@ -1,3 +1,5 @@
+![File](https://github.com/lawrencethomp/business_app_angular/blob/master/business_app_art.PNG)
+
 The Business App uses the following Libraries and frameworks to power the engine:
 [Bulma](https://bulma.io/). which is made for simplicity. 
 * Responsive Web for mobile functionality
