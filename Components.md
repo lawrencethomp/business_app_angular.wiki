@@ -1,3 +1,6 @@
+## Angular Components
+As compared to Django, Angular uses [MVVM - Model-View-ViewModel](https://www.htmlgoodies.com/beyond/javascript/the-model-view-viewmodel-pattern-and-angular-development.html), which is different from MVC - Model View Controller, in that it is easier to implement two-way binding. The Business App now uses 2 way binding, so that it can easily pass updates to the contacts.
+
 ## Development
 Over the course of development of the Business App, component functionality has moved from being utilized in the components themselves, to occurring in services, being transferred to components. This allows for the components to be the views, rather than having controller and model logic.
 
